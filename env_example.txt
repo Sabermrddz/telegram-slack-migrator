@@ -1,0 +1,4 @@
+TELEGRAM_API_ID       → from my.telegram.org
+TELEGRAM_API_HASH     → from my.telegram.org
+TELEGRAM_GROUP        → group username (e.g. Jiraprj)
+SLACK_WEBHOOK_URL     → from Slack Incoming Webhooks
